@@ -23,6 +23,8 @@ https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/403766.ts
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/403764.ts
 #EXTINF:-1 tvg-id="espn_3" tvg-name="ESPN 3 México" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/51/ESPN3_Logo.png" group-title="Deportes",ESPN 3 México
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/410008.ts
+#EXTINF:-1 tvg-id="espn_4" tvg-name="ESPN 4 México" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/3840px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4 México
+https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/410008.ts
 #EXTINF:-1 tvg-id="Canal Fox" tvg-name="Fox México" tvg-logo="https://www.freepnglogos.com/uploads/hd-fox-blue-logo-png-6.png" group-title="Deportes",Fox México
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/848121.ts
 #EXTINF:-1 tvg-id="Canal Fox Sports" tvg-name="Fox Sports México" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/2560px-FOX_Sports_logo.svg.png" group-title="Deportes",Fox Sports México
@@ -57,10 +59,12 @@ https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/186448.ts
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/403763.ts
 #EXTINF:-1 tvg-id="DAZNF1" tvg-name="DAZN F1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/DAZN_F1_logo.png" group-title="Deportes",DAZN F1
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/856211.ts
-#EXTINF:-1 tvg-id="BeinÑ" tvg-name="Bein Sports Ñ" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Bein_Sport_en_español_logo.svg/250px-Bein_Sport_en_español_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" group-title="Deportes",Bein Sports Ñ
-https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/38.ts
+#EXTINF:-1 tvg-id="TNTSPORTSAR" tvg-name="TNT Sports Argentina" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f4/TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" group-title="Deportes",TNT Sports Argentina
+https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/221.ts
 #EXTINF:-1 tvg-id="tnt" tvg-name="TNT" tvg-logo="https://1000marcas.net/wp-content/uploads/2025/01/TNT-Logo.png" group-title="Cable",TNT
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/403787.ts
+#EXTINF:-1 tvg-id="space" tvg-name="Space" tvg-logo="https://images.seeklogo.com/logo-png/31/2/space-logo-png_seeklogo-314707.png" group-title="Cable",Space
+https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/159.ts
 #EXTINF:-1 tvg-id="NatGeo" tvg-name="National Geographic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/National-Geographic-Logo.svg/1280px-National-Geographic-Logo.svg.png" group-title="Cable",National Geographic
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/154.ts
 #EXTINF:-1 tvg-id="History" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/History_Logo.svg/1952px-History_Logo.svg.png" group-title="Cable",History Channel
@@ -106,7 +110,8 @@ https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/403762.ts
 #EXTINF:-1 tvg-id="LAKERSEVENTS" tvg-name="Eventos: L.A. Lakers" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Los_Angeles_Lakers_logo.svg/2560px-Los_Angeles_Lakers_logo.svg.png" group-title="Eventos",Los Angeles Lakers Games
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/389116.ts
 #EXTINF:-1 tvg-id="CHIVASEVENTS" tvg-name="Eventos: Chivas" tvg-logo="https://1000marcas.net/wp-content/uploads/2020/03/Chivas-Logo-2018.png" group-title="Eventos",Chivas FC Partidos
-http://aioplus.es:80/live/ALAM5462/jVf3Q5Bg/1849197.ts
+https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/948881.ts
+
 #EXTINF:-1 tvg-id="863339" tvg-name="MX | FOX One 1 (SOLO EVENTOS)" tvg-logo="https://futuretv.mx/logos/canales.v158645616521/mex.foxone1.png" group-title="[EN VIVO] TV | México / Mexico",MX | FOX One 1 (SOLO EVENTOS)
 https://ftvpro.net:8443/live/AlanCuera628/sn3e9zpssyGy/863339.ts
 #EXTINF:-1 tvg-id="863339" tvg-name="MX | FOX One 1 (SOLO EVENTOS)" tvg-logo="https://futuretv.mx/logos/canales.v158645616521/mex.foxone1.png" group-title="[EN VIVO] TV | Deportes / Sports",MX | FOX One 1 (SOLO EVENTOS)
